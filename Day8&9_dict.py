@@ -70,9 +70,23 @@ for val in car.values():
 
 print("line change")
 
-
 # 3. Key-Value Tuple Iteration (.items())
 for key, val in car.items():
     print(f"{key} -> {val}")
 
-# forkeys(), items(), values(), keys(), popitems(), update(), setdefault(),
+#Dictionary Copying & Merging (Python 3.9+)
+dict1 = {"a": 1, "b": 2}
+dict2 = {"b": 20, "c": 3}
+dict3 = {"c": 40.5,5:9, "d":"kapil"}
+
+# Merge Operator (|) [Python 3.9+]
+merged = dict1 | dict2          # {'a': 1, 'b': 20, 'c': 3} (dict2 overrides dict1)
+print(merged)
+# Update Operator (|=) [Python 3.9+]
+dict1 |= dict3                  # Updates dict1 in place dict1 = dict1 | dict3
+print(dict1, dict3)
+# Dictionary Unpacking (**)
+merged_old = {**dict2, **dict1}
+print(merged_old)
+
+# forkeys(), items(), values(), keys(), popitems(), update(), setdefault()
