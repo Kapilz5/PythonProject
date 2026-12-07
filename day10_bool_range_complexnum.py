@@ -74,6 +74,8 @@ print(*range(5))              # Output: 0 1 2 3 4
 for num in range(3):
     print(num, end=" ")       # Output: 0 1 2
 
+print("line")
+
 #Even though range calculates values on the fly, Python optimizes key sequence operations:
 r = range(10, 100, 5)         # 10, 15, 20, ..., 95
 

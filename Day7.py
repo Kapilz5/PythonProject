@@ -11,11 +11,6 @@ b = (2,8)
 a += b
 print(a)
 
-d = 5
-e = 6
-e = d+e
-print(e)
-
 #Hashability & Dict Keys
 valid_key = (1, 2, "a")      # Hashable -> Valid dict key / set item
 invalid_key = (1, 2, [3, 4])  # Unhashable -> Raises TypeError!

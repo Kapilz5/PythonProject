@@ -37,9 +37,7 @@ print(t[2:1:-1])     # Output: (50, 40, 30, 20, 10) (Reversed tuple)
 point = (10, 20, 30)
 x, y, z = point              # x=10, y=20, z=30
 print(x, y, z)
-point1 = [10, 20, 30]
-a,b,c = point1
-print(a,b,c)
+
 # Extended Unpacking using Asterisk (*)
 first1, *middle1, last1 = (1, 2, 3, 4, 5, 6)
 print(first1)   # 1
@@ -72,5 +70,4 @@ print(sum(t))                # 14
 print(sorted(t))             # Returns a NEW sorted LIST: [1, 2, 2, 2, 3, 4]
 
 #Immutability Edge Cases & Concatenation
-
 #hash()

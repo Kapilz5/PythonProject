@@ -13,8 +13,8 @@ s3 = set(range(5))             # {0, 1, 2, 3, 4}
 
 # 4. Set Comprehension
 s4 = {x for x in range(10) if x % 2 == 0}  # {0, 2, 4, 6, 8}
-
 print(s4)
+
 # 5. Immutable Set (frozenset)
 frozen = frozenset([1, 2, 3])  # Cannot be modified; CAN be a set element or dict ke
 print(frozen)
@@ -22,6 +22,7 @@ print(frozen)
 fruits = {"apple", "banana"}
 fruits.add("cherry")               # {"apple", "banana", "cherry"}
 fruits.update(["mango", "grape"])  # Adds all items to the set
+#you can use tuple, set or list in update, if you use string then it'll iterate with it's each character
 print(fruits)
 
 tags = {"python", "coding", "data"}
@@ -68,4 +69,4 @@ print(x.isdisjoint(z))         # True
 print(x.isdisjoint(y))         # False (share 1 and 2)
 
 #union(), intersection(), difference(), symmetric_difference(), intersection_update()
-# issubset(), issuperset(), isdisjoint(), discardS
+# issubset(), issuperset(), isdisjoint(), discard()

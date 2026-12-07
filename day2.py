@@ -3,10 +3,6 @@ list1 = list(a)
 print(list1)
 
 list1 = []
-
-
-
-
 list3 =[1,2]
 list4 = list3 * 6
 print(list4)
@@ -14,7 +10,7 @@ print(list4)
 for i in range(5):
     print(i)
 
-h = [x**2 for x in range(5)]
+h = [x**2 for x in range(5)] #List Comprehension
 print(h)
 
 matrix = [[0] * 3] * 3
@@ -26,7 +22,7 @@ print(matrix1)
 
 nums = [10, 20, 30, 40, 50]
 print(nums[4])
-num2 = nums[1:4]
+num2 = nums[1:4]  #[start:stop:step]
 print(num2)
 
 name = "Srijoni"

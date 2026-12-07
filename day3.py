@@ -17,14 +17,16 @@ data[-1] = 99                   # [10, 25, 30, 99]
 
 # Update slice (replace multiple items)
 data[1:3] = [200, 300]          # [10, 200, 300, 99]
+print(data)
 data[1:3] = [250]
 print(data)
 
+#Delete
 items = ["a", "b", "c", "d", "e"]
 print(items)
 del items[0]
 print(items)# ['b', 'c', 'd', 'e']
-val = items.pop(2)
+val = items.pop(2) #default last
 print(val)
 print(items)# Removes index 2 ('d') -> returns 'd' -> items: ['b', 'c', 'e']
 items.remove("b")

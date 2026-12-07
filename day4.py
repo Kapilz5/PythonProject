@@ -3,4 +3,3 @@ created_tuple = ("kapil",29,"male",140)
 rev_tuple = created_tuple[::-1]
 print(rev_tuple)
 
-#
